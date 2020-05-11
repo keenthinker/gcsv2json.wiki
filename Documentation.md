@@ -28,7 +28,7 @@ The REST API can be used in two ways:
 
 In order to pass the Google link as URL query parameter, the link needs to be encoded using [encodeURIComponent](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/encodeURIComponent)
 
-Calling [the translations example spreadsheet](https://docs.google.com/spreadsheets/d/e/2PACX-1vRz58LmAPaCFKsMBRKZH30el7acWcSh8M7XROiNtoRfOMMWHb4bt6eQLjf9F8TF3ayV-tD2hIfrZZyJ/pub?gid=0&single=true&output=csv) with curl looks like this: 
+Calling [the translations example spreadsheet](https://docs.google.com/spreadsheets/d/e/2PACX-1vRz58LmAPaCFKsMBRKZH30el7acWcSh8M7XROiNtoRfOMMWHb4bt6eQLjf9F8TF3ayV-tD2hIfrZZyJ/pub?gid=0&single=true&output=csv) with curl (or in a browser) looks like this: 
 ```
 curl https://gcsv2json.now.sh/api/?csv=https%3A%2F%2Fdocs.google.com%2Fspreadsheets%2Fd%2Fe%2F2PACX-1vRz58LmAPaCFKsMBRKZH30el7acWcSh8M7XROiNtoRfOMMWHb4bt6eQLjf9F8TF3ayV-tD2hIfrZZyJ%2Fpub%3Fgid%3D0%26single%3Dtrue%26output%3Dcsv
 ```
@@ -64,4 +64,7 @@ The function
 
 ## Is it used in production?
 
-Yes - [https://keenthinker.com/100daysoftechstartup](https://keenthinker.com/100daysoftechstartup)
+Yes! 😃  
+ 
+* [https://keenthinker.com/100daysoftechstartup](https://keenthinker.com/100daysoftechstartup)
+* at the live demo page [https://gcsv2json.now.sh/livedemo.html](https://gcsv2json.now.sh/livedemo.html)
