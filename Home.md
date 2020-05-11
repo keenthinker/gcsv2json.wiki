@@ -1,6 +1,23 @@
-# Welcome to the gcsv2json (Google CSV to JSON) documentation!
+# Welcome to the gcsv2json (Google Spreadsheet CSV to JSON) documentation!
 
 ## What is gcsv2json?
+
+[Google CSV to JSON converter (https://gcsv2json.now.sh/)](https://gcsv2json.now.sh/) is a REST API, that converts a single Google Spreadsheet published to the web in CSV format to JSON format.
+
 ## How to publish a Google Sheet to CSV?
+
+This is how you publish your Google Spreadsheet to the web in CSV format:
+
+1. Go to Google Sheets and open or create your Google Spreadsheet
+2. Publish your Google Sheet as a CSV
+3. Copy the link
+4. Use the link as a parameter to the gcsv2json API (see How to use the gcsv2json REST API)
+
 ## How to use the gcsv2json REST API?
+
+The API can be used in two ways:
+
+* with query parameter
+* request with data in body
+
 ## How does gcsv2json work?
