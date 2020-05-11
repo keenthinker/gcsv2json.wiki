@@ -1,1 +1,0 @@
-[next - How to publish Google Spreadsheet to CSV](https://github.com/keenthinker/gcsv2json/wiki/How-to-publish-a-Google-Sheet-to-CSV%3F)
