@@ -1,5 +1,3 @@
-# How to publish a Google Sheet to CSV?
-
 This is how you publish your Google Spreadsheet to the web in CSV format:
 
 1. Go to Google Sheets and open or create your Google Spreadsheet
