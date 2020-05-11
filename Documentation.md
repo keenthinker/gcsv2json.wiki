@@ -53,7 +53,7 @@ curl https://gcsv2json.now.sh/api/?csv=https%3A%2F%2Fdocs.google.com%2Fspreadshe
 
 ## How does gcsv2json work?
 
-The REST API is a **F**unction **A**s **A** **S**ervice hosted on (vercel.com (formerly now))(https://vercel.com/).
+The REST API is a **F**unction **A**s **A** **S**ervice hosted on [vercel.com (formerly now)](https://vercel.com/).
 
 The function 
 
