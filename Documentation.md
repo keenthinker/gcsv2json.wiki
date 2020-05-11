@@ -61,3 +61,7 @@ The function
 * parses it to array of arrays using [Ben Nadels CSV parser](https://www.bennadel.com/blog/1504-ask-ben-parsing-csv-strings-with-javascript-exec-regular-expression-command.htm)
 * converts the array(s) to a JSON structure
 * serves the JSON to the consumer
+
+## Is it used in production?
+
+Yes - (https://keenthinker.com/100daysoftechstartup)[https://keenthinker.com/100daysoftechstartup]
