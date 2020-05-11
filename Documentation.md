@@ -22,9 +22,13 @@ This is how you publish your Google Spreadsheet to the web in CSV format:
 
 ## How to use the gcsv2json REST API?
 
-The API can be used in two ways:
+The REST API can be used in two ways:
 
 * with query parameter
+in order to pass the Google link as an URL parameter, it needs to be encoded using [encodeURIComponent](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/encodeURIComponent)
+
+
 * request with data in body
+
 
 ## How does gcsv2json work?
