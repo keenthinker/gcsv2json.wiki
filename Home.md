@@ -8,12 +8,3 @@
 2. [How to use the gcsv2json REST API](https://github.com/keenthinker/gcsv2json/wiki/How-to-use-the-gcsv2json-REST-API%3F)
 3. [How does gcsv2json work](https://github.com/keenthinker/gcsv2json/wiki/How-does-gcsv2json-work%3F)
 4. [Is it used in production](https://github.com/keenthinker/gcsv2json/wiki/Is-it-used-in-production%3F)
-
-
-
-## Is it used in production?
-
-Yes! 😃  
- 
-* [https://keenthinker.com/100daysoftechstartup](https://keenthinker.com/100daysoftechstartup)
-* at the live demo page [https://gcsv2json.now.sh/livedemo.html](https://gcsv2json.now.sh/livedemo.html)
