@@ -38,7 +38,7 @@ Using JavaScript
 csv = 'https://docs.google.com/spreadsheets/d/e/2PACX-1vSMtzdDStex7LdeOQVEDXwYYK6X-y2RESCfo0OaNy6KdchNeSuzDF3eUDIDbk-u_L-YWaVtxQ1bUACa/pub?gid=1200614530&single=true&output=csv';
 fetch("https://gcsv2json.now.sh/api/?csv=" + encodeURIComponent(csv))
 .then(response => response.json())
-.then(data => $('#output').text(JSON.stringify(data, null, 2)));
+.then(data => console.log(JSON.stringify(data, null, 2));
 ```
 
 * **request with data in body**
