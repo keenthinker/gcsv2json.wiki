@@ -64,4 +64,4 @@ The function
 
 ## Is it used in production?
 
-Yes - (https://keenthinker.com/100daysoftechstartup)[https://keenthinker.com/100daysoftechstartup]
+Yes - [https://keenthinker.com/100daysoftechstartup](https://keenthinker.com/100daysoftechstartup)
