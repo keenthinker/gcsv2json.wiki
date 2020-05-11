@@ -10,16 +10,6 @@
 4. [Is it used in production](https://github.com/keenthinker/gcsv2json/wiki/Is-it-used-in-production%3F)
 
 
-## How does gcsv2json work?
-
-The REST API is a **F**unction **A**s **A** **S**ervice hosted on [vercel.com (formerly now)](https://vercel.com/).
-
-The function 
-
-* downloads the CSV table
-* parses it to array of arrays using [Ben Nadels CSV parser](https://www.bennadel.com/blog/1504-ask-ben-parsing-csv-strings-with-javascript-exec-regular-expression-command.htm)
-* converts the array(s) to a JSON structure
-* serves the JSON to the consumer
 
 ## Is it used in production?
 
